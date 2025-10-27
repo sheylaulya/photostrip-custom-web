@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Photobooth</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="left-side">
+            <div class="title">
+                <p>Hihi Photbooth</p>
+                <div class="tagline">
+                    <p>Ini isinya tagline harusnya panjang sih</p>
+                </div>
+            </div>
+
+            <video id="video" autoplay></video>
+            <div class="controls">
+                <div class="controls-timer">
+                    <p>Timer</p>
+                    <input type="number" min="0" placeholder="" id="timer">
+                    <p>Detik</p>
+                </div>
+
+
+
+                <button id="capture-btn">Capture</button>
+                <div id="countdown-display"></div>
+                <div id="flash"></div>
+
+            </div>
+
+        </div>
+        <div class="right-side">
+            <div class="before-snap" id="before-snap">
+                <img src="assets/img/example-pic.png" alt="">
+                <p>Hasil foto mu <br>akan muncul disini</p>
+            </div>
+            <div class="after-snap">
+                <div class="" id="photos"></div>
+            </div>
+        </div>
+
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
